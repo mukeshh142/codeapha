@@ -1,0 +1,4 @@
+AAPL: 5 × 180 = 900
+TSLA: 2 × 250 = 500
+
+Total Investment Value: $1400
